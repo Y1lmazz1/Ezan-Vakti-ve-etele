@@ -43,4 +43,33 @@ npm install
 # Android projesini hazırlayın / çalıştırın
 npx expo run:android
 # veya
-npx react-native run-android
+npx expo start --web
+```
+
+---
+
+## 🛠️ Kullanılan Teknolojiler
+
+- **Mobil & Web Çatısı:** React Native (`0.76.7`), Expo SDK 52
+- **Vakit & Kıble Hesaplama:** `adhan`, `dayjs`
+- **Cihaz & Sensörler:** `expo-location`, `expo-notifications`, `expo-sensors`, `react-native-calendars`, `@react-native-async-storage/async-storage`
+
+---
+
+## 📂 Klasör Yapısı
+
+```text
+Ezan-Vakti-ve-etele/
+├── App.js
+├── app.json
+├── package.json
+└── src/
+    ├── api/         # Ezan vakti API entegrasyonu (prayerApi.js)
+    ├── components/  # Arayüz bileşenleri (PrayerCard.js vb.)
+    ├── config/      # Uygulama yapılandırması
+    ├── context/     # Durum yönetimi (Context API)
+    ├── hooks/       # Özel React hook'ları
+    ├── screens/     # Uygulama ekranları
+    ├── services/    # Bildirim ve konum servisleri
+    └── styles/      # Tema ve stil dosyaları
+```
